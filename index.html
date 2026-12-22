@@ -1,0 +1,355 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABHIJAT JOSHI | Cricket Community</title>
+<meta name="description" content="Shahenshah - Cricket updates, match analysis and community insights.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #030405;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 65px 14px 35px;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  position: relative;
+  text-align: center;
+  background: linear-gradient(145deg,#111,#090909);
+  border: 1px solid #292929;
+  border-radius: 36px;
+  padding: 112px 24px 42px;
+  margin-top: 35px;
+  box-shadow: 0 0 30px rgba(0,153,255,.07);
+}
+
+/* PROFILE IMAGE */
+.profile {
+  position: absolute;
+  top: -66px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  padding: 5px;
+  background: #079fea;
+  box-shadow: 0 0 22px rgba(0,153,255,.35);
+}
+
+.profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #080808;
+}
+
+/* TITLE */
+h1 {
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: .5px;
+  margin-bottom: 17px;
+}
+
+/* MEMBERS */
+.members {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: #202020;
+  border: 1px solid #3a3a3a;
+  border-radius: 40px;
+  padding: 9px 17px;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 26px;
+}
+
+.members .blue {
+  color: #20a9ed;
+}
+
+.online {
+  width: 9px;
+  height: 9px;
+  background: #20c875;
+  border-radius: 50%;
+}
+
+/* DESCRIPTION */
+.description {
+  color: #aaa;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 23px;
+}
+
+.readmore {
+  display: block;
+  color: #20a9ed;
+  font-weight: bold;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+/* TELEGRAM BUTTON */
+.telegram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  width: 100%;
+  min-height: 72px;
+  background: linear-gradient(110deg,#168dc9,#27b2e9);
+  color: #fff;
+  border-radius: 23px;
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: .4px;
+  box-shadow: 0 5px 22px rgba(0,153,255,.27);
+  animation: floating 2s ease-in-out infinite,
+             glowing 2.5s ease-in-out infinite;
+  transition: .3s;
+}
+
+.telegram:hover {
+  transform: scale(1.025);
+  box-shadow: 0 5px 30px rgba(0,153,255,.5);
+}
+
+.telegram svg {
+  width: 27px;
+  height: 27px;
+  fill: white;
+}
+
+/* BUTTON ANIMATIONS */
+@keyframes floating {
+  0%,100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes glowing {
+  0%,100% {
+    box-shadow: 0 5px 18px rgba(0,153,255,.2);
+  }
+  50% {
+    box-shadow: 0 5px 30px rgba(0,153,255,.5);
+  }
+}
+
+/* REDIRECT BOX */
+.redirect {
+  margin-top: 21px;
+  background: #1e1e1e;
+  border: 1px solid #414141;
+  border-radius: 22px;
+  padding: 15px 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.redirect-text {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.redirect-text small {
+  display: block;
+  color: #aaa;
+  font-size: 13px;
+  font-weight: normal;
+  margin-top: 5px;
+}
+
+.count {
+  border: 4px solid #159edb;
+  border-left-color: #555;
+  border-radius: 50%;
+  width: 47px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-top: 25px;
+}
+
+@media(max-width:380px) {
+  .container {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .telegram {
+    font-size: 19px;
+    min-height: 65px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .telegram {
+    animation: none;
+  }
+}
+</style>
+  
+
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- PROFILE IMAGE LINK -->
+  <div class="profile">
+    <img src="p.jpg" alt="Shahenshah">
+  </div>
+
+  <h1>ABHIJAT JOSHI</h1>
+
+  <div class="members">
+    <span class="blue">👥</span>
+    1,15,890 Members
+    <span class="online"></span>
+  </div>
+
+  <div class="description">
+    🏏 Cricket Predictions &amp; Match Analysis<br>
+    📊 Daily Match Insights | Cricket Updates<br>
+    💬 Community Support 24/7
+  </div>
+
+  <span class="readmore">Read full bio</span>
+
+  <!-- TELEGRAM CHANNEL LINK -->
+  <a href="https://t.me/+SpczeLRF0E44Yzk1" class="telegram" id="telegramBtn">
+
+    <svg viewBox="0 0 24 24">
+      <path d="M9.78 15.67 9.4 21.1c.55 0 .79-.24 1.08-.53l2.59-2.48 5.37 3.93c.99.55 1.69.26 1.95-.91L23.92 3.5c.35-1.45-.52-2.02-1.47-1.67L1.12 10.17c-1.43.56-1.41 1.35-.25 1.71l5.47 1.71L19.05 5.8c.6-.4 1.15-.18.7.22z"></path>
+    </svg>
+
+    JOIN TELEGRAM
+  </a>
+
+  <div class="redirect">
+    <div class="redirect-text">
+      <span>Telegram Community</span>
+      <small>Click above to join</small>
+    </div>
+
+    <div class="count">✓</div>
+  </div>
+
+  <div class="footer">
+    Cricket Updates • Match Insights • Community
+  </div>
+  <div style="
+    position: fixed;
+    bottom: 10px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    color: #ffffff;
+    z-index: 9999;
+">
+    ads managed by
+    <a href="https://telegram.me/+LiETHEERYtgzNjU1"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="
+          color: #00d9ff;
+          text-decoration: none;
+          font-weight: bold;
+       ">
+       APEagency
+    </a>
+</div>
+    <div id="redirectTimer" style="
+  text-align:center;
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  margin:20px auto;
+">
+  Redirecting in <span id="countdown">10</span> seconds...
+</div>
+</div>
+
+<script>
+let seconds = 10;
+
+const redirectURL = "https://t.me/+SpczeLRF0E44Yzk1";
+
+const timer = setInterval(function() {
+    seconds--;
+
+    const countdown = document.getElementById("countdown");
+
+    if (countdown) {
+        countdown.textContent = seconds;
+    }
+
+    if (seconds <= 0) {
+        clearInterval(timer);
+        window.location.href = redirectURL;
+    }
+}, 1000);
+</script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2095131661137960');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2095131661137960&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+</body>
+</html>
+
